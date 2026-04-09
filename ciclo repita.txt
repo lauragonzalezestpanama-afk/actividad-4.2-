@@ -1,0 +1,14 @@
+entero n, i
+
+inicio
+    escriba "Ingrese N: "
+    lea n
+
+    i <- 1
+
+    repita
+        escriba i
+        llamar nueva_linea
+        i <- i + 1
+    hasta(i > n)
+fin

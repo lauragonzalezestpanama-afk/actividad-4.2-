@@ -1,0 +1,17 @@
+caracter letra
+entero contador
+
+inicio
+    contador <- 0
+
+    repita
+        escriba "Ingrese caracter: "
+        lea letra
+
+        si letra <> '.' entonces
+            contador <- contador + 1
+        fin si
+    hasta(letra = '.')
+
+    escriba "Cantidad: ", contador
+fin

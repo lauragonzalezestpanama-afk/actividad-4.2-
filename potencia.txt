@@ -1,0 +1,24 @@
+entero base, exponente, i, resultado
+
+inicio
+    escriba "Base: "
+    lea base
+    escriba "Exponente: "
+    lea exponente
+
+    resultado <- 1
+
+    si exponente = 0 entonces
+        resultado <- 1
+    sino
+        si base = 0 entonces
+            resultado <- 0
+        sino
+            para i <- 1 hasta exponente haga
+                resultado <- resultado * base
+            fin para
+        fin si
+    fin si
+
+    escriba "Resultado: ", resultado
+fin

@@ -1,0 +1,26 @@
+caracter letra
+entero contador
+entero estado
+
+inicio
+    contador <- 0
+    estado <- 0
+
+    repita
+        escriba "Ingrese caracter: "
+        lea letra
+
+        contador <- contador + 1
+
+        segun estado hacer
+            0: si letra = 'l' entonces estado <- 1 fin si
+            1: si letra = 'a' entonces estado <- 2 sino estado <- 0 fin si
+            2: si letra = 'p' entonces estado <- 3 sino estado <- 0 fin si
+            3: si letra = 'i' entonces estado <- 4 sino estado <- 0 fin si
+            4: si letra = 'z' entonces estado <- 5 sino estado <- 0 fin si
+        fin segun
+
+    hasta(estado = 5)
+
+    escriba "Caracteres leidos: ", contador
+fin

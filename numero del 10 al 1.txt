@@ -1,0 +1,11 @@
+entero i
+
+inicio
+    i <- 10
+
+    mientras i >= 1 haga
+        escriba i
+        llamar nueva_linea
+        i <- i - 1
+    fin mientras
+fin

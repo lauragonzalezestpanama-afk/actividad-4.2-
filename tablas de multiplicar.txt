@@ -1,0 +1,12 @@
+entero i, tabla, resultado
+
+inicio
+    escriba "Ingrese la tabla: "
+    lea tabla
+
+    para i <- 1 hasta 10 haga
+        resultado <- tabla * i
+        escriba tabla, " x ", i, " = ", resultado
+        llamar nueva_linea
+    fin para
+fin
